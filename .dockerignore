@@ -1,0 +1,14 @@
+node_modules
+dist
+.git
+.gitignore
+.env.*
+README.md
+LICENSE
+.github
+.vscode
+Dockerfile
+docker-compose.yml
+nginx.conf
+.dockerignore
+*.md
